@@ -2,6 +2,7 @@
 	"name": "moq-poc",
 	"private": true,
 	"type": "module",
+	"packageManager": "pnpm@12.29.0",
 	"scripts": {
 		"dev": "cf dev",
 		"build": "cf build",
